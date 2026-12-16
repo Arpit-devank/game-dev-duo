@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"2742f4156874d952","type":"text","text":"HI","x":-600,"y":-280,"width":250,"height":60},
+		{"id":"882543869084aff9","type":"text","text":"Just fun begin","x":-260,"y":-220,"width":250,"height":58},
+		{"id":"a400afb8ffc0ffa0","x":109,"y":-475,"width":250,"height":60,"type":"text","text":"d1"},
+		{"id":"171d2798be475974","x":109,"y":-280,"width":250,"height":60,"type":"text","text":"d3"},
+		{"id":"33ad40706ad2d7b8","x":109,"y":-380,"width":250,"height":60,"type":"text","text":"d2"},
+		{"id":"7ad4e432097389d9","type":"text","text":"d1","x":420,"y":-280,"width":250,"height":60},
+		{"id":"e60e72f865d2445c","type":"text","text":"d2","x":420,"y":-380,"width":250,"height":60},
+		{"id":"b0253d9e181127e9","type":"text","text":"d3","x":420,"y":-475,"width":250,"height":60},
+		{"id":"d114adcdaf09adcd","x":420,"y":-580,"width":250,"height":60,"type":"text","text":"Stack"},
+		{"id":"cb15658d0224a538","x":517,"y":-209,"width":250,"height":60,"type":"text","text":""},
+		{"id":"15a478c016154eb9","type":"text","text":"d1","x":720,"y":-280,"width":250,"height":60},
+		{"id":"088516848d8bbd9c","type":"text","text":"d2","x":720,"y":-380,"width":250,"height":60},
+		{"id":"3fd875b1dc996fd0","type":"text","text":"d3","x":720,"y":-475,"width":250,"height":60},
+		{"id":"17941cb87b374d39","type":"text","text":"Stack","x":720,"y":-580,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"9aaba20b139fa655","fromNode":"882543869084aff9","fromSide":"top","toNode":"2742f4156874d952","toSide":"bottom"}
+	]
+}

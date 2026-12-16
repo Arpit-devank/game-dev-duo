@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "0de7df5c9ec9bd9c",
+    "type": "split",
+    "children": [
+      {
+        "id": "372896aa350a5d33",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3e8e0ae38dde787",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Main.canvas",
+                "viewState": {
+                  "x": 1.4650274315578713,
+                  "y": -11.9995486277381,
+                  "zoom": -1.181524358457989
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Main"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "67c192fc0bb88e98",
+    "type": "split",
+    "children": [
+      {
+        "id": "7c6c0956b2c07c23",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3935ca9d872a90e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0165bdc7bb51eb75",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d2684ed1fee077cf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e245f14ac0e24048",
+    "type": "split",
+    "children": [
+      {
+        "id": "e19c9a6441027169",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "784ba284bc5f5345",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "5f01a63994a6c2a1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "fcf5e3efabec47ed",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "450daf001dcaca0b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c79dab0465ddab25",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e3e8e0ae38dde787",
+  "lastOpenFiles": [
+    "Good Practices.canvas",
+    "Game Development Progress.md",
+    "assets/GD-Topics.png",
+    "Untitled.md",
+    "Pasted image 20260926085111.png",
+    "Pasted image 20260926085147.png",
+    "Main.canvas",
+    "assets/bladed-crimson-mecha-dragon-armor.png",
+    "assets/sliver-dragon-winged-knight.png",
+    "Character Morphs.canvas",
+    "assets/sliver-dragon-heavy-knight.png",
+    "assets/sliver-dragon-female-knight.png",
+    "assets/bladed-dragon-knight.png",
+    "bladed-crimson-mecha-dragon-armor.jfif",
+    "assets/smc reference - Skylark.png",
+    "assets/well smc - arthur.png",
+    "assets",
+    "Untitled 1.md",
+    "learnt/Welcome.md",
+    "learnt/TryingItOut.canvas",
+    "learnt/Learn Maths.md",
+    "learnt/create a link.md",
+    "learnt",
+    "2026-09-24.md",
+    "Untitled.base"
+  ]
+}

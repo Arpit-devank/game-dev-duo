@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"2f7f0bafdd44e7b3","type":"file","file":"assets/GD-Topics.png","x":0,"y":0,"width":333,"height":400},
+		{"id":"ffe34e3dbbb30266","x":-520,"y":370,"width":250,"height":60,"type":"text","text":"Game Hooks/Juice"}
+	],
+	"edges":[
+		{"id":"c6525e98200ccb97","fromNode":"ffe34e3dbbb30266","fromSide":"right","toNode":"2f7f0bafdd44e7b3","toSide":"left"}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"0bd2b859b336828b","x":366,"y":-218,"width":250,"height":60,"type":"text","text":""},
+		{"id":"3474b2395075b8ae","type":"text","text":"GD","x":-620,"y":-40,"width":250,"height":60,"color":"6"},
+		{"id":"f1adbe98be339c53","type":"text","text":"Character + Morphs","x":-620,"y":-180,"width":250,"height":60},
+		{"id":"fd2481f8633fad4b","type":"file","file":"Character Morphs.canvas","x":-460,"y":-620,"width":365,"height":280},
+		{"id":"7adeefdd82448285","type":"text","text":"Progress","x":-620,"y":100,"width":250,"height":60},
+		{"id":"7ff887173781ff21","type":"file","file":"Game Development Progress.md","x":-370,"y":300,"width":290,"height":200},
+		{"id":"6417415885a8f499","x":-220,"y":-40,"width":143,"height":60,"type":"text","text":"Game Hook"},
+		{"id":"ae68610e0b558240","x":100,"y":-123,"width":225,"height":166,"type":"file","file":"Good Practices.canvas"}
+	],
+	"edges":[
+		{"id":"caf68e1470e20689","fromNode":"3474b2395075b8ae","fromSide":"top","toNode":"f1adbe98be339c53","toSide":"bottom"},
+		{"id":"a67bac3299734f26","fromNode":"f1adbe98be339c53","fromSide":"top","toNode":"fd2481f8633fad4b","toSide":"bottom"},
+		{"id":"640303d3fa436b77","fromNode":"3474b2395075b8ae","fromSide":"bottom","toNode":"7adeefdd82448285","toSide":"top"},
+		{"id":"7a698e233394c612","fromNode":"7adeefdd82448285","fromSide":"bottom","toNode":"7ff887173781ff21","toSide":"top"},
+		{"id":"847f80e44e19ee1c","fromNode":"3474b2395075b8ae","fromSide":"right","toNode":"6417415885a8f499","toSide":"left"},
+		{"id":"099dce8485106261","fromNode":"6417415885a8f499","fromSide":"right","toNode":"ae68610e0b558240","toSide":"left"}
+	]
+}
